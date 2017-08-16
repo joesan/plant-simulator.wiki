@@ -36,7 +36,7 @@ Payload:
   {
    "powerPlantId" : 2,
    "command" : "dispatch",
-   "value" : 100.0,
+   "value" : 800.0,
    "powerPlantType" : "RampUpType"
   }
 ```
