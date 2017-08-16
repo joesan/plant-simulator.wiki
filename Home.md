@@ -5,13 +5,14 @@ URL:
   `http://localhost:9000/powerPlant/1/dispatch`
 
 Payload:
-  ```json
+  ```javascript
   {
     "powerPlantId" : 1,
     "command" : "turnOn",
     "value" : true,
     "powerPlantType" : "OnOffType"
-  }```
+  }
+```
 
 #### To Dispatch a RampUpType PowerPlant:
 URL:
