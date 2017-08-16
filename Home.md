@@ -13,6 +13,20 @@ Payload:
     "powerPlantType" : "OnOffType"
   }
 ```
+#### To ReturnToNormal a OnOffType PowerPlant:
+URL:
+  `http://localhost:9000/powerPlant/1/dispatch`
+
+Payload:
+  ```javascript
+  {
+    "powerPlantId" : 1,
+    "command" : "turnOn",
+    "value" : false,
+    "powerPlantType" : "OnOffType"
+  }
+```
+
 #### To Dispatch a RampUpType PowerPlant:
 URL:
   `http://localhost:9000/powerPlant/2/dispatch`
@@ -22,6 +36,20 @@ Payload:
   {
    "powerPlantId" : 2,
    "command" : "dispatch",
+   "value" : 100.0,
+   "powerPlantType" : "RampUpType"
+  }
+```
+
+#### To ReturnToNormal a RampUpType PowerPlant:
+URL:
+  `http://localhost:9000/powerPlant/2/dispatch`
+
+Payload:
+  ```javascript
+  {
+   "powerPlantId" : 2,
+   "command" : "returnToNormal",
    "value" : 100.0,
    "powerPlantType" : "RampUpType"
   }
