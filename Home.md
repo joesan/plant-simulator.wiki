@@ -3,6 +3,10 @@ Welcome to the plant-simulator wiki!
 #### To Dispatch a OnOffType PowerPlant:
 `URL: `
   `http://localhost:9000/powerPlant/1/dispatch`
+
+
+
+
 `Payload:`
   `{`
     `"powerPlantId" : 1,`
