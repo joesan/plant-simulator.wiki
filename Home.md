@@ -14,15 +14,17 @@ Payload:
   }```
 
 #### To Dispatch a RampUpType PowerPlant:
-`URL: `
+URL:
   `http://localhost:9000/powerPlant/2/dispatch`
-`Payload:`
-  `{`
-    `"powerPlantId" : 2,`
-    `"command" : "dispatch",`
-    `"value" : 100.0,`
-    `"powerPlantType" : "RampUpType"`
-  `}`
+
+Payload:
+  ```json
+  {
+   "powerPlantId" : 2,
+   "command" : "dispatch",
+   "value" : 100.0,
+   "powerPlantType" : "RampUpType"
+  }```
 
 #### To fetch the PowerPlant details
 `URL: http://localhost:9000/powerPlant/2/details`
