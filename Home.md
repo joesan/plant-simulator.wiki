@@ -5,7 +5,8 @@ URL:
   `http://localhost:9000/powerPlant/1/dispatch`
 
 Payload:
-  ```{
+  ```json
+  {
     "powerPlantId" : 1,
     "command" : "turnOn",
     "value" : true,
