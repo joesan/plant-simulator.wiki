@@ -26,6 +26,19 @@ Payload:
     "powerPlantType" : "OnOffType"
   }
 ```
+[OR]
+
+#### To ReturnToNormal a OnOffType PowerPlant:
+URL:
+  `http://localhost:9000/powerPlant/1/release`
+
+Payload:
+  ```javascript
+  {
+    "powerPlantId" : 1
+  }
+```
+You might wonder why I need a Payload, but hang tight - I would like to have the option to ReturnToNormal at a specific power value! Hence the need for this Payload at the moment!
 
 #### To Dispatch a RampUpType PowerPlant:
 URL:
@@ -41,19 +54,17 @@ Payload:
   }
 ```
 
-#### To ReturnToNormal a RampUpType PowerPlant:
+#### To ReturnToNormal a OnOffType PowerPlant:
 URL:
-  `http://localhost:9000/powerPlant/2/dispatch`
+  `http://localhost:9000/powerPlant/1/release`
 
 Payload:
   ```javascript
   {
-   "powerPlantId" : 2,
-   "command" : "returnToNormal",
-   "value" : 100.0,
-   "powerPlantType" : "RampUpType"
+    "powerPlantId" : 1
   }
 ```
+You might wonder why I need a Payload, but hang tight - I would like to have the option to ReturnToNormal at a specific power value! Hence the need for this Payload at the moment!
 
 #### To fetch the PowerPlant details
 URL: `http://localhost:9000/powerPlant/2/details`
