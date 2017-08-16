@@ -54,7 +54,7 @@ Payload:
   }
 ```
 
-#### To ReturnToNormal a OnOffType PowerPlant:
+#### To ReturnToNormal a RampUpType PowerPlant:
 URL:
   `http://localhost:9000/powerPlant/1/release`
 
