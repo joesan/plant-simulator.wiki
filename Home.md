@@ -4,10 +4,7 @@ Welcome to the plant-simulator wiki!
 URL:
   `http://localhost:9000/powerPlant/1/dispatch`
 
-
-
-
-`Payload:`
+Payload:
   `{`
     `"powerPlantId" : 1,`
     `"command" : "turnOn",`
