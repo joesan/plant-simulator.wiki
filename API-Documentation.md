@@ -69,3 +69,11 @@ URL: `http://localhost:9000/powerPlant/2/details`
 
 #### To fetch the PowerPlant telemetry
 URL: `http://localhost:9000/powerPlant/2/telemetry`
+
+There are also API endpoints to tap into some events that happen in the application. These API endpoints are implemented as WebSocket endpoints:
+
+#### To fetch all Events and Alerts for all PowerPlant's
+URL: `ws://localhost:9000/powerPlant/events`
+
+#### To fetch all Events and Alerts for a specific PowerPlant
+URL: `ws://localhost:9000/powerPlant/events?id=2`
