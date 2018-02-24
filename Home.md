@@ -20,3 +20,6 @@ The API's are built using:
 2. Slick
 3. Monix
 4. Akka
+5. MySQL
+
+Additionally, a Kafka broker is employed with which we can send signal status which can then be visualised! [Currently this is under development]
