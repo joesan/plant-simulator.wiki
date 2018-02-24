@@ -1,73 +1,7 @@
 Welcome to the plant-simulator wiki!
 
-#### To Dispatch a OnOffType PowerPlant:
-URL:
-  `http://localhost:9000/powerPlant/1/dispatch`
+## What is Plant Simulator?
 
-Payload:
-  ```javascript
-  {
-    "powerPlantId" : 1,
-    "command" : "turnOn",
-    "value" : true,
-    "powerPlantType" : "OnOffType"
-  }
-```
-#### To ReturnToNormal a OnOffType PowerPlant:
-URL:
-  `http://localhost:9000/powerPlant/1/dispatch`
+Normally in a PowerPlant, there are several power producing units. Each one of these power producing units could be turned on which means or in other words, it can be ramped up. The other way around should also be possible which means I can be a power consuming unit in a PowerPlant and this power consuming unit could be seen as a load to which I can send a singal so that I consume power from the grid.
 
-Payload:
-  ```javascript
-  {
-    "powerPlantId" : 1,
-    "command" : "turnOn",
-    "value" : false,
-    "powerPlantType" : "OnOffType"
-  }
-```
-[OR]
-
-#### To ReturnToNormal a OnOffType PowerPlant:
-URL:
-  `http://localhost:9000/powerPlant/1/release`
-
-Payload:
-  ```javascript
-  {
-    "powerPlantId" : 1
-  }
-```
-You might wonder why I need a Payload, but hang tight - I would like to have the option to ReturnToNormal at a specific power value! Hence the need for this Payload at the moment!
-
-#### To Dispatch a RampUpType PowerPlant:
-URL:
-  `http://localhost:9000/powerPlant/2/dispatch`
-
-Payload:
-  ```javascript
-  {
-   "powerPlantId" : 2,
-   "command" : "dispatch",
-   "value" : 800.0,
-   "powerPlantType" : "RampUpType"
-  }
-```
-
-#### To ReturnToNormal a RampUpType PowerPlant:
-URL:
-  `http://localhost:9000/powerPlant/1/release`
-
-Payload:
-  ```javascript
-  {
-    "powerPlantId" : 1
-  }
-```
-You might wonder why I need a Payload, but hang tight - I would like to have the option to ReturnToNormal at a specific power value! Hence the need for this Payload at the moment!
-
-#### To fetch the PowerPlant details
-URL: `http://localhost:9000/powerPlant/2/details`
-
-#### To fetch the PowerPlant telemetry
-URL: `http://localhost:9000/powerPlant/2/telemetry`
+This simulation does exactly that. I can register either a power producing unit or a power consuming unit with this simulation application. When registering these units, I specify how much power each one has and how much power I can ramp up or ramp down. I then expose an API with which I can communicate with the simulator.
