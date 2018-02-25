@@ -77,3 +77,6 @@ URL: `ws://localhost:9000/powerPlant/events`
 
 #### To fetch all Events and Alerts for a specific PowerPlant
 URL: `ws://localhost:9000/powerPlant/events?id=2`
+
+#### To fetch TelemetrySignals for a specific PowerPlant
+URL: `ws://localhost:9000/powerPlant/events?id=1`
