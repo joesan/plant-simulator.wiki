@@ -2,7 +2,7 @@ Welcome to the plant-simulator wiki!
 
 ## What is Plant Simulator?
 
-This is a simple simulator application that simulates the running of a power producing plant. The application works by exposing several API's that can be used to get the status of a PowerPlant.
+This is a simple simulator application that simulates the running of a power producing plant. The application works by exposing several [API's](https://github.com/joesan/plant-simulator/wiki/API-Documentation) that can be used to get the status of a PowerPlant.
 
 For simplicity, this simulator assumes that there are essentially two types of power producing
 plants:
