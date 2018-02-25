@@ -72,6 +72,8 @@ URL: `http://localhost:9000/powerPlant/2/telemetry`
 
 There are also API endpoints to tap into some events that happen in the application. These API endpoints are implemented as WebSocket endpoints:
 
+NOTE: Please refer [here](https://chrome.google.com/webstore/detail/simple-websocket-client/pfdhoblngboilpfeibdedpjgfnlcodoo?hl=en) to set up a WebSocket client locally on your Chrome browser so that you can test these Endpoints!
+
 #### To fetch all Events and Alerts for all PowerPlant's
 URL: `ws://localhost:9000/powerPlant/events`
 
