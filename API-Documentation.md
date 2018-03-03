@@ -77,15 +77,19 @@ There are also API endpoints to tap into some events that happen in the applicat
 ```
 
 #### To fetch all Events and Alerts for all PowerPlant's
-URL: `ws://localhost:9000/powerPlant/events`
+URL: 
+  `ws://localhost:9000/powerPlant/events`
 
 #### To fetch all Events and Alerts for a specific PowerPlant
-URL: `ws://localhost:9000/powerPlant/events?id=2`
+URL: 
+  `ws://localhost:9000/powerPlant/events?id=2`
 
 #### To fetch TelemetrySignals for a specific PowerPlant
-URL: `ws://localhost:9000/powerPlant/events?id=1`
+URL: 
+  `ws://localhost:9000/powerPlant/events?id=1`
 
-#### We have a very special EndPoint that demonstrates the Resiliency of our EventStreams
-URL: http://localhost:9000/powerPlant/1/killEventStream
+#### We have a very special EndPoint that demonstrates the Resiliency of our WebSocket Event Streams
+URL: 
+  `http://localhost:9000/powerPlant/1/killEventStream`
 
 This EndPoint works only for OnOffType PowerPlant's because, I have implemented the Kill mechanism only for these PowerPlant types. This is anyway just for demonstration purposes. Even if you keep calling this EndPoint when your application is up and running, you will not notice any damaging effects. The Events WebSocket stream will just continue to push events to the WebSocket clients that have already connected to it! Isn't this cool?
