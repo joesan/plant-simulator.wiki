@@ -99,3 +99,5 @@ URL:
   `http://localhost:9000/plantsim/powerplant/1/killEventStream`
 
 This EndPoint works only for OnOffType PowerPlant's because, I have implemented the Kill mechanism only for these PowerPlant types. This is anyway just for demonstration purposes. Even if you keep calling this EndPoint when your application is up and running, you will not notice any damaging effects. The Events WebSocket stream will just continue to push events to the WebSocket clients that have already connected to it! Isn't this cool?
+
+For more information, have a look here: https://www.reactivemanifesto.org/
