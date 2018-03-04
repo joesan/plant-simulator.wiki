@@ -6,7 +6,7 @@ Every API Endpoint below is relative to this base URL!
 
 #### To Dispatch a OnOffType PowerPlant:
 URL:
-  `powerPlant/1/dispatch`
+  `powerplant/1/dispatch`
 
 Payload:
   ```javascript
@@ -19,7 +19,7 @@ Payload:
 ```
 #### To ReturnToNormal a OnOffType PowerPlant:
 URL:
-  `powerPlant/1/dispatch`
+  `powerplant/1/dispatch`
 
 Payload:
   ```javascript
@@ -34,7 +34,7 @@ Payload:
 
 #### To ReturnToNormal a OnOffType PowerPlant:
 URL:
-  `powerPlant/1/release`
+  `powerplant/1/release`
 
 Payload:
   ```javascript
@@ -46,7 +46,7 @@ You might wonder why I need a Payload, but hang tight - I would like to have the
 
 #### To Dispatch a RampUpType PowerPlant:
 URL:
-  `powerPlant/2/dispatch`
+  `powerplant/2/dispatch`
 
 Payload:
   ```javascript
@@ -60,7 +60,7 @@ Payload:
 
 #### To ReturnToNormal a RampUpType PowerPlant:
 URL:
-  `powerPlant/1/release`
+  `powerplant/1/release`
 
 Payload:
   ```javascript
@@ -71,10 +71,10 @@ Payload:
 You might wonder why I need a Payload, but hang tight - I would like to have the option to ReturnToNormal at a specific power value! Hence the need for this Payload at the moment!
 
 #### To fetch the PowerPlant details
-URL: `powerPlant/2/details`
+URL: `powerplant/2/details`
 
 #### To fetch the PowerPlant telemetry
-URL: `powerPlant/2/telemetry`
+URL: `powerplant/2/telemetry`
 
 There are also API endpoints to tap into some events that happen in the application. These API endpoints are implemented as WebSocket endpoints:
 
@@ -84,7 +84,7 @@ There are also API endpoints to tap into some events that happen in the applicat
 
 #### To fetch all Events and Alerts for all PowerPlant's
 URL: 
-  `ws://localhost:9000/plantSim/powerPlant/events`
+  `ws://localhost:9000/plantsim/powerplant/events`
 
 #### To fetch all Events and Alerts for a specific PowerPlant
 URL: 
@@ -92,10 +92,10 @@ URL:
 
 #### To fetch TelemetrySignals for a specific PowerPlant
 URL: 
-  `ws://localhost:9000/plantSim/powerPlant/events?id=1`
+  `ws://localhost:9000/plantsim/powerplant/events?id=1`
 
 #### We have a very special EndPoint that demonstrates the Resiliency of our WebSocket Event Streams
 URL: 
-  `http://localhost:9000/plantSim/powerPlant/1/killEventStream`
+  `http://localhost:9000/plantsim/powerplant/1/killEventStream`
 
 This EndPoint works only for OnOffType PowerPlant's because, I have implemented the Kill mechanism only for these PowerPlant types. This is anyway just for demonstration purposes. Even if you keep calling this EndPoint when your application is up and running, you will not notice any damaging effects. The Events WebSocket stream will just continue to push events to the WebSocket clients that have already connected to it! Isn't this cool?
