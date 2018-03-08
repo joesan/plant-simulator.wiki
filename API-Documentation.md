@@ -128,6 +128,8 @@ URL:
 URL: 
   `ws://localhost:9000/plantsim/powerplant/events?id=1`
 
+## Special API's - Use it at your own risk!
+
 #### We have a very special EndPoint that demonstrates the Resiliency of our WebSocket Event Streams
 URL: 
   `/powerplant/1/killEventStream`
