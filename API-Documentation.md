@@ -91,6 +91,13 @@ There are also API endpoints to tap into some events that happen in the applicat
 ```diff
 +NOTE: Please refer [here](https://chrome.google.com/webstore/detail/simple-websocket-+client/pfdhoblngboilpfeibdedpjgfnlcodoo?hl=en) to set up a WebSocket client locally on your Chrome browser so +that you can test these Endpoints!
 ```
+## Streaming API's
+
+We have several streaming API's that you can tap into. They are as below!
+
+Note: For the Heroku version of the API, use the following as the base url:
+
+`wss://cryptic-taiga-18841.herokuapp.com/plantsim`
 
 #### To fetch all Events and Alerts for all PowerPlant's
 URL: 
