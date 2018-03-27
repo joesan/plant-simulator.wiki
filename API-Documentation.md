@@ -129,10 +129,6 @@ URL:
 URL: 
   `ws://localhost:9000/plantsim/powerplant/signals?id=1`
 
-#### To fetch TelemetrySignals for a all PowerPlant's
-URL: 
-  `ws://localhost:9000/plantsim/powerplant/signals`
-
 ## Special API's - Use it at your own risk!
 
 #### We have a very special EndPoint that demonstrates the Resiliency of our WebSocket Event Streams
