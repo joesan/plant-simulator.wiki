@@ -124,9 +124,14 @@ URL:
 URL: 
   `ws://localhost:9000/plantsim/powerPlant/events?id=2`
 
+
 #### To fetch TelemetrySignals for a specific PowerPlant
 URL: 
-  `ws://localhost:9000/plantsim/powerplant/events?id=1`
+  `ws://localhost:9000/plantsim/powerplant/signals?id=1`
+
+#### To fetch TelemetrySignals for a all PowerPlant's
+URL: 
+  `ws://localhost:9000/plantsim/powerplant/signals`
 
 ## Special API's - Use it at your own risk!
 
