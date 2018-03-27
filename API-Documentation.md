@@ -122,7 +122,7 @@ URL:
 
 #### To fetch all Events and Alerts for a specific PowerPlant
 URL: 
-  `ws://localhost:9000/plantsim/powerPlant/events?id=2`
+  `ws://localhost:9000/plantsim/powerplant/events?id=2`
 
 
 #### To fetch TelemetrySignals for a specific PowerPlant
