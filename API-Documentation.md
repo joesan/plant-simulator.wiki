@@ -10,7 +10,7 @@ The base url for all API Endpoint's is located at:
 
 When you run your application locally, this will be your default base url:
 
-`http://localhost/9000/plantsim`
+`http://localhost:9000/plantsim`
 
 Every API Endpoint below is relative to this base URL!
 
