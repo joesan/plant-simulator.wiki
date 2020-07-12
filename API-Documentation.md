@@ -16,7 +16,7 @@ Before you browse through the API's below, the application also exposed JVM metr
 
 `http://localhost:9000/plantsim/app/metrics`
 
-Every API Endpoint below is relative to this base URL!
+Every API Endpoint below is relative to the base URL!
 
 ## PowerPlant Operations API
 
