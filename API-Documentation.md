@@ -8,9 +8,13 @@ The base url for all API Endpoint's is located at:
 
 ## On your Local Machine
 
-When you run your application locally, this will be your default base url:
+When you run your application locally, this will be your default base URL:
 
 `http://localhost:9000/plantsim`
+
+Before you browse through the API's below, the application also exposed JVM metrics as an end-point:
+
+`http://localhost:9000/plantsim/app/metrics`
 
 Every API Endpoint below is relative to this base URL!
 
